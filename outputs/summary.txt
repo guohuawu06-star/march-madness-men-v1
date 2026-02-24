@@ -1,0 +1,11 @@
+March Madness Men v1 - baseline Elo (free Kaggle data)
+Seasons used: 2022, 2023, 2024, 2025
+Holdout season: 2025
+Holdout games: 5641
+Holdout mean logloss (winner rows): 0.5767
+
+Outputs written:
+- outputs/seasons_used.csv
+- outputs/team_elo_final.csv
+- outputs/game_predictions_holdout.csv
+- outputs/summary.txt

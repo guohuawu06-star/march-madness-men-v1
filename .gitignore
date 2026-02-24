@@ -1,0 +1,11 @@
+# R / RStudio
+.Rhistory
+.RData
+.Rproj.user/
+
+# local temp/cache
+kaggle_tmp/
+outputs.zip
+
+# raw data (too large for GitHub)
+data/raw/
